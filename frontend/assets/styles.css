@@ -1,0 +1,246 @@
+/* NEURAWATT Smart-Grid Energy Intelligence Styling */
+:root {
+  --nw-navy: #0f172a;
+  --nw-slate: #334155;
+  --nw-muted: #64748b;
+  --nw-bg: #f8fafc;
+  --nw-card: #ffffff;
+  --nw-border: #e2e8f0;
+  --nw-green: #16a34a;
+  --nw-green-soft: #dcfce7;
+  --nw-amber: #d97706;
+  --nw-amber-soft: #fef3c7;
+  --nw-red: #dc2626;
+  --nw-red-soft: #fee2e2;
+  --nw-sidebar-w: 252px;
+  --nw-sidebar-collapsed-w: 74px;
+}
+
+body {
+  background-color: var(--nw-bg);
+  color: var(--nw-navy);
+  font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.nw-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+.nw-sidebar {
+  width: var(--nw-sidebar-w);
+  background: #ffffff;
+  border-right: 1px solid var(--nw-border);
+  display: flex;
+  flex-direction: column;
+  transition: width 0.2s ease;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  z-index: 100;
+  flex-shrink: 0;
+}
+
+.nw-sidebar.collapsed {
+  width: var(--nw-sidebar-collapsed-w);
+}
+
+.nw-sidebar.collapsed .nw-nav-label,
+.nw-sidebar.collapsed .nw-brand-text,
+.nw-sidebar.collapsed .nw-sidebar-footer-text {
+  display: none;
+}
+
+.nw-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 16px;
+  border-bottom: 1px solid var(--nw-border);
+}
+
+.nw-brand-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: var(--nw-green);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+.nw-brand-title {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--nw-navy);
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+}
+
+.nw-brand-sub {
+  font-size: 0.7rem;
+  color: var(--nw-muted);
+}
+
+.nw-nav {
+  padding: 12px 10px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.nw-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: var(--nw-slate);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 4px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.nw-nav-link:hover {
+  background: #f1f5f9;
+  color: var(--nw-navy);
+}
+
+.nw-nav-link.active {
+  background: var(--nw-green-soft);
+  color: var(--nw-green);
+  font-weight: 600;
+}
+
+.nw-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.nw-topbar {
+  background: #ffffff;
+  border-bottom: 1px solid var(--nw-border);
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  position: sticky;
+  top: 0;
+  z-index: 90;
+  flex-wrap: wrap;
+}
+
+.nw-content {
+  padding: 20px 24px 36px;
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.nw-card {
+  background: var(--nw-card);
+  border: 1px solid var(--nw-border);
+  border-radius: 12px;
+  padding: 18px 20px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  height: 100%;
+}
+
+.nw-kpi-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--nw-muted);
+}
+
+.nw-kpi-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--nw-navy);
+  margin: 6px 0 4px;
+}
+
+.nw-kpi-sub {
+  font-size: 0.8rem;
+  color: var(--nw-muted);
+}
+
+.nw-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.nw-pill-demo {
+  background: var(--nw-amber-soft);
+  color: var(--nw-amber);
+  border: 1px solid #fde68a;
+}
+
+.nw-pill-live {
+  background: var(--nw-green-soft);
+  color: var(--nw-green);
+  border: 1px solid #bbf7d0;
+}
+
+.nw-pill-inactive {
+  background: #f1f5f9;
+  color: var(--nw-muted);
+}
+
+.nw-demo-banner {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  color: #92400e;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-size: 0.85rem;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.nw-appliance-card {
+  background: #ffffff;
+  border: 1px solid var(--nw-border);
+  border-radius: 10px;
+  padding: 14px;
+  transition: border-color 0.15s ease;
+}
+
+.nw-appliance-card:hover {
+  border-color: #cbd5e1;
+}
+
+@media (max-width: 992px) {
+  .nw-sidebar {
+    width: var(--nw-sidebar-collapsed-w);
+  }
+
+  .nw-sidebar .nw-nav-label,
+  .nw-sidebar .nw-brand-text,
+  .nw-sidebar .nw-sidebar-footer-text {
+    display: none;
+  }
+
+  .nw-content {
+    padding: 16px;
+  }
+}

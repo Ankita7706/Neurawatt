@@ -1,0 +1,9 @@
+household,report_type,data_mode,name_en,category,current_power_w,daily_kwh,weekly_kwh,monthly_kwh,share_pct,daily_cost_inr,monthly_cost_inr
+Test Home,daily,DEMONSTRATION DATA,Refrigerator,Continuous / Compressor,158.2,1.874,1.87,56.22,9.0,10.87,326.05
+Test Home,daily,DEMONSTRATION DATA,Air Conditioner,HVAC / Variable Inverter,1469.5,13.113,13.11,393.38,63.1,76.05,2281.62
+Test Home,daily,DEMONSTRATION DATA,Washing Machine,Multi-phase Motor,2.0,0.26,0.26,7.81,1.3,1.51,45.31
+Test Home,daily,DEMONSTRATION DATA,Television,Entertainment,4.0,0.766,0.77,22.99,3.7,4.44,133.32
+Test Home,daily,DEMONSTRATION DATA,Lighting,Steady Resistive / LED,0.0,0.963,0.96,28.88,4.6,5.58,167.48
+Test Home,daily,DEMONSTRATION DATA,Microwave,High-Power Transient,2.0,0.426,0.43,12.78,2.0,2.47,74.14
+Test Home,daily,DEMONSTRATION DATA,Water Heater,Resistive Heating,0.0,0.988,0.99,29.64,4.8,5.73,171.89
+Test Home,daily,DEMONSTRATION DATA,Other Loads,Background / Misc,49.9,2.401,2.4,72.04,11.5,13.93,417.82

@@ -1,0 +1,15 @@
+{
+  "household_name": "Bhubaneswar Smart Home #01",
+  "tariff_inr_per_kwh": 5.8,
+  "currency": "INR",
+  "currency_symbol": "₹",
+  "power_unit": "W",
+  "refresh_interval_ms": 2000,
+  "language": "en",
+  "notifications_enabled": true,
+  "high_load_threshold_w": 3500.0,
+  "active_dataset": "demo_odisha_home",
+  "window_size": 59,
+  "normalization": "zscore",
+  "model_backend": "demo"
+}

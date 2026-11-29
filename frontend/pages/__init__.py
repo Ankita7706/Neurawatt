@@ -1,0 +1,1 @@
+"""NEURAWATT dashboard pages."""

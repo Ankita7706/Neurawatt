@@ -1,0 +1,9 @@
+household,report_type,data_mode,name_en,category,current_power_w,daily_kwh,weekly_kwh,monthly_kwh,share_pct,daily_cost_inr,monthly_cost_inr
+Bhubaneswar Smart Home #01,daily,DEMONSTRATION DATA,Refrigerator,Continuous / Compressor,149.0,1.542,1.54,46.27,7.5,8.95,268.39
+Bhubaneswar Smart Home #01,daily,DEMONSTRATION DATA,Air Conditioner,HVAC / Variable Inverter,1429.2,13.172,13.17,395.16,64.2,76.4,2291.95
+Bhubaneswar Smart Home #01,daily,DEMONSTRATION DATA,Washing Machine,Multi-phase Motor,2.0,0.27,0.27,8.1,1.3,1.57,47.0
+Bhubaneswar Smart Home #01,daily,DEMONSTRATION DATA,Television,Entertainment,4.0,0.761,0.76,22.84,3.7,4.42,132.5
+Bhubaneswar Smart Home #01,daily,DEMONSTRATION DATA,Lighting,Steady Resistive / LED,0.0,0.953,0.95,28.59,4.6,5.53,165.8
+Bhubaneswar Smart Home #01,daily,DEMONSTRATION DATA,Microwave,High-Power Transient,2.0,0.426,0.43,12.79,2.1,2.47,74.2
+Bhubaneswar Smart Home #01,daily,DEMONSTRATION DATA,Water Heater,Resistive Heating,0.0,0.985,0.99,29.56,4.8,5.72,171.47
+Bhubaneswar Smart Home #01,daily,DEMONSTRATION DATA,Other Loads,Background / Misc,59.7,2.408,2.41,72.25,11.7,13.97,419.03

@@ -1,0 +1,74 @@
+{
+  "demo@neurawatt.in": {
+    "full_name": "Ankita Dutta (Demo)",
+    "email": "demo@neurawatt.in",
+    "household_name": "Bhubaneswar Smart Home #01",
+    "district": "Khordha",
+    "salt": "075f5bfe60202e04619bf462ce1bf335",
+    "password_hash": "5da2782a2713dc29b2f74a55ea05cd0c89a30f51fe88f6f72a265fec2284dcef",
+    "created_at": "2026-11-30 00:24:54"
+  },
+  "user_6e6c615b@example.com": {
+    "full_name": "Test User",
+    "email": "user_6e6c615b@example.com",
+    "household_name": "Cuttack Home",
+    "district": "Cuttack",
+    "salt": "111022e384ab7536fe7774c1381b0ad2",
+    "password_hash": "7ce3c772d752753492c69fe3fe20c4c0ef5eafe5e3cb979391623bccd95d79c0",
+    "created_at": "2026-11-30 00:24:54"
+  },
+  "user_93ea649e@example.com": {
+    "full_name": "Test User",
+    "email": "user_93ea649e@example.com",
+    "household_name": "Cuttack Home",
+    "district": "Cuttack",
+    "salt": "1239f6cfdd9ab7fb6e0a83b4e46c8142",
+    "password_hash": "ec542f338a4e9fa5a8021a782e347f7abcecff3d56ed8f0dac6f0dee9ee0f5ae",
+    "created_at": "2026-11-30 00:41:37"
+  },
+  "user_d4416cfa@example.com": {
+    "full_name": "Test User",
+    "email": "user_d4416cfa@example.com",
+    "household_name": "Cuttack Home",
+    "district": "Cuttack",
+    "salt": "8639fd639e4701d08809fea6422fc707",
+    "password_hash": "6c15e4b370f139d1921910c554b87d188c2f80e788be6f25b92745ae9ccb7264",
+    "created_at": "2026-11-30 00:44:52"
+  },
+  "user_8b7cf019@example.com": {
+    "full_name": "Test User",
+    "email": "user_8b7cf019@example.com",
+    "household_name": "Cuttack Home",
+    "district": "Cuttack",
+    "salt": "e8395d737dbf57f4618ee032b1d01b74",
+    "password_hash": "4fb9b4b1b113ba1ff4fad4a68714fcd6273dac1c9f0632f75973638566b2573a",
+    "created_at": "2026-11-30 00:52:00"
+  },
+  "user_6977a571@example.com": {
+    "full_name": "Test User",
+    "email": "user_6977a571@example.com",
+    "household_name": "Cuttack Home",
+    "district": "Cuttack",
+    "salt": "cbcfb8cc917e6bd7997b716b28710d88",
+    "password_hash": "7f909ca1cecc87c070febb14df9bf20e2fda5c7f5970f52176d618b62f87564b",
+    "created_at": "2026-11-30 00:57:12"
+  },
+  "user_a9cbf47c@example.com": {
+    "full_name": "Test User",
+    "email": "user_a9cbf47c@example.com",
+    "household_name": "Cuttack Home",
+    "district": "Cuttack",
+    "salt": "3ac9bc316a15680b10337361301dc1fb",
+    "password_hash": "579634d71b9a540c1e74d2ae650c2310cebb0b0af1e0702865a51a170008ca3e",
+    "created_at": "2026-11-30 01:00:16"
+  },
+  "user_9b91e5ff@example.com": {
+    "full_name": "Test User",
+    "email": "user_9b91e5ff@example.com",
+    "household_name": "Cuttack Home",
+    "district": "Cuttack",
+    "salt": "6e8a90956a9840c64bdeaf0676f2d442",
+    "password_hash": "1645b55df8187a8e6c14db56925ceeb2a29d295d547d777db788725db46a68e6",
+    "created_at": "2026-11-30 01:02:48"
+  }
+}
